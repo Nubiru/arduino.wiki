@@ -1,71 +1,55 @@
 ## 📖 Navegación
 
 ### 🏠 Principal
-- **[[Home|Home]]**
-- [[README Completo|../README.md]]
+- **[[Home]]** - Página principal de la wiki
 
 ---
 
-### 🚀 Inicio Rápido
-- [[Inicio Rápido|Inicio-Rapido]]
-- [[Instalación|Instalacion]]
-- [[Primera Ejecución|Primera-Ejecucion]]
+### 📄 Documentación
+- [README Completo](../README.md) - Documentación completa del proyecto
+- [Instrucciones de Entrega](../INSTRUCCIONES_PROFESOR.md) - Guía para Wokwi y GitHub
 
 ---
 
-### 💻 Código
-- [[Código Arduino (C)|Codigo-Arduino]]
-- [[Código Ensamblador|Codigo-Ensamblador]]
-- [[Comparación C vs ASM|Comparacion]]
+### 💻 Archivos del Proyecto
+
+**Código Fuente:**
+- [blink_leds.ino](../blink_leds.ino) - Código Arduino (C)
+- [blink_leds.asm](../blink_leds.asm) - Código Assembly (AVR)
+
+**Configuración Wokwi:**
+- [diagram.json](../diagram.json) - Circuito virtual
+- [wokwi.toml](../wokwi.toml) - Configuración
+
+**Referencias:**
+- [tarea.txt](../tarea.txt) - Requisitos del profesor
+- [asm.txt](../asm.txt) - Ejemplo Assembly
 
 ---
 
-### 🔌 Hardware
-- [[Diagrama de Circuito|Circuito]]
-- [[Lista de Componentes|Componentes]]
-- [[Conexiones|Conexiones]]
+### 🚀 Enlaces Rápidos
+
+**README - Secciones:**
+- [Requisitos de Hardware](../README.md#requisitos-de-hardware)
+- [Cómo Ejecutar en Wokwi](../README.md#cómo-ejecutar-en-wokwi-extensión-vscode)
+- [Funcionalidad](../README.md#funcionalidad-explicada)
+- [Comparación C vs ASM](../README.md#comparación-de-código-c-vs-ensamblador)
+- [Objetivos de Aprendizaje](../README.md#objetivos-de-aprendizaje)
+- [Troubleshooting](../README.md#troubleshooting)
 
 ---
 
-### 📚 Tutoriales
-- [[Cómo Usar Wokwi|Tutorial-Wokwi]]
-- [[Subir a Arduino|Tutorial-Arduino]]
-- [[Compilar Assembly|Tutorial-Assembly]]
-- [[GitHub y Wokwi.com|Tutorial-Compartir]]
+### 🌐 Enlaces Externos
+
+- [Wokwi.com](https://wokwi.com) - Simulador online
+- [Arduino Docs](https://www.arduino.cc/reference/en/)
+- [ATmega328P Datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf)
+- [AVR Instruction Set](http://ww1.microchip.com/downloads/en/devicedoc/atmel-0856-avr-instruction-set-manual.pdf)
 
 ---
 
-### 🎓 Conceptos Técnicos
-- [[Debouncing|Debouncing]]
-- [[Pull-up Resistors|Pull-Up]]
-- [[Registros AVR|Registros-AVR]]
-- [[Delays y Timing|Timing]]
+### 👨‍🎓 Proyecto
 
----
-
-### 🔧 Troubleshooting
-- [[Problemas Comunes|Troubleshooting]]
-- [[LEDs no parpadean|Fix-LEDs]]
-- [[Botón no funciona|Fix-Boton]]
-- [[Error de compilación|Fix-Compilacion]]
-
----
-
-### 📦 Recursos
-- [[Referencias|Referencias]]
-- [[Enlaces Útiles|Enlaces]]
-- [[Datasheets|Datasheets]]
-
----
-
-### 🎯 Extras
-- [[Mejoras Futuras|Mejoras]]
-- [[FAQ|FAQ]]
-- [[Glosario|Glosario]]
-
----
-
-### 👨‍🎓 Información
-- [[Sobre el Proyecto|About]]
-- [[Licencia|License]]
-- [[Autor|Author]]
+**Alumno:** Gabriel Osemberg
+**Curso:** Microcontroladores
+**Año:** 2025
