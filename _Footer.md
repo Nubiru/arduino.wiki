@@ -2,7 +2,7 @@
 
 **Proyecto Arduino: Control de LEDs con Botón** | 🎓 Proyecto Universitario 2025
 
-📚 [README Completo](../README.md) | 💻 [Código Arduino](blink_leds.ino) | ⚙️ [Código Assembly](blink_leds.asm) | 🔗 [Repositorio](https://github.com/tu-usuario/tu-repo)
+📚 [README Completo](../README.md) | 💻 [Código Arduino](../blink_leds.ino) | ⚙️ [Código Assembly](../blink_leds.asm) | 📝 [Instrucciones](../INSTRUCCIONES_PROFESOR.md)
 
 ---
 
@@ -38,10 +38,10 @@
 
 ---
 
-**¿Encontraste un error?** Abre un [Issue](https://github.com/tu-usuario/tu-repo/issues) | **¿Tienes una mejora?** Envía un [Pull Request](https://github.com/tu-usuario/tu-repo/pulls)
-
 ---
 
-© 2025 | Proyecto Educativo | Licencia MIT | Curso de Microcontroladores
+**Alumno:** Gabriel Osemberg | **Curso:** Microcontroladores | **Año:** 2025
 
-*Última actualización: Noviembre 2025*
+© 2025 | Proyecto Educativo | Curso de Microcontroladores
+
+*Documentación completa disponible en [README.md](../README.md)*
