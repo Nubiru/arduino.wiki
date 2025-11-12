@@ -1,6 +1,7 @@
 # 🎓 Proyecto Arduino: Control de LEDs con Botón
 
-# Alumno: Gabriel Osemberg
+Alumno: Gabriel Osemberg
+
 
 Bienvenido a la documentación del proyecto de **Control de LEDs con Temporización Variable mediante Botón**.
 
@@ -102,28 +103,30 @@ Este proyecto incluye **DOS versiones** del mismo programa:
 
 ---
 
-## 📚 Páginas de la Wiki
+## 📚 Documentación del Proyecto
 
-Explora las diferentes secciones de la documentación:
+### 📖 Documentos Principales
 
-### 🏗️ Implementación
-- [[Código Arduino (C)|Codigo-Arduino]] - Explicación detallada del código C
-- [[Código Ensamblador|Codigo-Ensamblador]] - Análisis del código Assembly
-- [[Comparación C vs ASM|Comparacion]] - Diferencias entre ambas implementaciones
+- **[README Completo](../README.md)** - Documentación completa con todas las secciones
+- **[Instrucciones de Entrega](../INSTRUCCIONES_PROFESOR.md)** - Guía paso a paso para Wokwi.com y GitHub
 
-### 🔧 Hardware
-- [[Diagrama de Circuito|Circuito]] - Esquemático detallado del circuito
-- [[Lista de Componentes|Componentes]] - BOM completo del proyecto
+### 💻 Archivos de Código
 
-### 📖 Tutoriales
-- [[Cómo Usar Wokwi|Tutorial-Wokwi]] - Guía paso a paso del simulador
-- [[Subir a Arduino Físico|Tutorial-Arduino]] - Programación del hardware real
-- [[Compilar Assembly|Tutorial-Assembly]] - Compilación con avra/avrdude
+- **[blink_leds.ino](../blink_leds.ino)** - Implementación en C/Arduino (código principal)
+- **[blink_leds.asm](../blink_leds.asm)** - Implementación en Assembly AVR (educativo)
 
-### 🎓 Conceptos
-- [[Debouncing de Botones|Debouncing]] - Técnica anti-rebote
-- [[Pull-up Resistors|Pull-Up]] - Resistencias de pull-up
-- [[Registros AVR|Registros-AVR]] - PORT, DDR, PIN explicados
+### 🔍 Secciones del README
+
+El README contiene toda la información necesaria:
+
+- **[Requisitos de Hardware](../README.md#requisitos-de-hardware)** - Lista de componentes y diagrama
+- **[Cómo Ejecutar en Wokwi](../README.md#cómo-ejecutar-en-wokwi-extensión-vscode)** - Guía del simulador
+- **[Funcionalidad Explicada](../README.md#funcionalidad-explicada)** - Cómo funciona el proyecto
+- **[Comparación C vs Assembly](../README.md#comparación-de-código-c-vs-ensamblador)** - Diferencias entre implementaciones
+- **[Objetivos de Aprendizaje](../README.md#objetivos-de-aprendizaje)** - Qué aprenderás
+- **[Subir a Wokwi.com](../README.md#cómo-subir-a-wokwicom)** - Crear enlace compartible
+- **[Subir a GitHub](../README.md#cómo-subir-a-github)** - Crear repositorio
+- **[Troubleshooting](../README.md#troubleshooting)** - Solución de problemas
 
 ---
 
@@ -181,4 +184,4 @@ Libre de usar para aprendizaje y enseñanza.
 
 ---
 
-**¿Necesitas ayuda?** Revisa la sección [[Troubleshooting|Troubleshooting]] o el [README completo](../README.md).
+**¿Necesitas ayuda?** Revisa la sección [Troubleshooting](../README.md#troubleshooting) del README o el documento [Instrucciones de Entrega](../INSTRUCCIONES_PROFESOR.md).
